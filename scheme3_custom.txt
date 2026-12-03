@@ -1,0 +1,21 @@
+# =====================================================================
+# 瓦尔哈拉酒吧全息横幅 — 方案三【房内粘贴直链自助投影配置表】
+# =====================================================================
+# 1. 允许在房内输入自定义直链的权限策略：
+#    MODE=OWNER_AND_ADMINS  （仅当前房主 + 下方全局管理员可贴直链，防止路人捣乱）
+#    MODE=ADMINS_ONLY       （仅下方全局管理员可贴直链）
+#    MODE=EVERYONE          （房间内任何人可贴直链，不建议公开房开启）
+MODE=OWNER_AND_ADMINS
+
+# 2. 全局超级管理员（无论谁开房都拥有投影控制权，英文逗号分隔）
+GLOBAL_ADMINS=白了戈白
+
+# 3. 推荐给外部群组自助使用的 VRChat 官方白名单免费直链域名：
+#    - GitHub Pages : https://baile2338.github.io/valhalla-banners/banners/slot_01.png
+#    - ImgBB        : https://i.ibb.co/xxxx/banner.png
+#    - Postimages   : https://i.postimg.cc/xxxx/banner.png
+#    - Imgur        : https://i.imgur.com/xxxx.png
+#    - Dropbox      : https://dl.dropboxusercontent.com/...
+#
+# 4. 图片硬性规格（VRChat 官方限制）：
+#    - 分辨率不超过 2048 x 2048，且必须是无跳转的图片直链（.png / .jpg）
