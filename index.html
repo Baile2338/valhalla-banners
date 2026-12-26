@@ -3,27 +3,150 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VA-11 HALL-A 全息横幅托管中心 (Baile2338)</title>
+<title>VA-11 HALL-A 云端五模块素材托管中心 (Baile2338)</title>
 <style>
-  body { background:#110d1c; color:#e9e4ff; font-family:system-ui,-apple-system,sans-serif; margin:0; padding:32px 20px; }
-  .wrap { max-width:920px; margin:0 auto; }
-  h1 { color:#ff5cc8; font-size:24px; margin-bottom:6px; }
-  .sub { color:#9f96c4; font-size:14px; margin-bottom:24px; }
+  :root { color-scheme: dark; }
+  body { background:#110d1c; color:#e9e4ff; font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif; margin:0; padding:28px 18px 56px; line-height:1.55; }
+  .wrap { max-width:1040px; margin:0 auto; }
+  h1 { color:#ff5cc8; font-size:24px; margin:0 0 6px; }
+  h2 { color:#7de2ff; font-size:17px; margin:24px 0 10px; }
+  .sub { color:#a69dc9; font-size:14px; margin-bottom:20px; }
+  .sub a { color:#7de2ff; text-decoration:none; }
+  .sub a:hover { text-decoration:underline; }
   .card { background:#1b152c; border:1px solid #3c2f63; border-radius:12px; padding:18px; margin-bottom:18px; }
-  .tag { display:inline-block; background:#3a1d5e; color:#ff8de0; padding:2px 10px; border-radius:999px; font-size:12px; margin-right:8px; }
-  img { width:100%; border-radius:8px; margin-top:12px; border:1px solid #4d3b7d; display:block; }
-  code { background:#0d0916; color:#7de2ff; padding:3px 7px; border-radius:5px; font-size:13px; word-break:break-all; }
+  .tag { display:inline-block; background:#3a1d5e; color:#ff8de0; padding:2px 10px; border-radius:999px; font-size:12px; margin-right:8px; font-weight:600; }
+  .tag-mod { background:#162f44; color:#7de2ff; }
+  code { background:#0d0916; color:#7de2ff; padding:2px 7px; border-radius:5px; font-size:12.5px; word-break:break-all; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
+  th, td { border:1px solid #352958; padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#241b3b; color:#ffb3e6; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:12px; margin-top:14px; }
+  .slot-box { background:#130e20; border:1px solid #312552; border-radius:9px; padding:12px; }
+  .slot-box.wide { grid-column: 1 / -1; }
+  .slot-title { font-size:12.5px; color:#c8bfe8; margin-bottom:6px; display:flex; justify-content:space-between; gap:8px; }
+  .slot-box img { max-width:100%; max-height:190px; object-fit:contain; border-radius:6px; border:1px solid #4d3b7d; display:block; margin-top:6px; background:repeating-conic-gradient(#1c162b 0% 25%, #130f1e 0% 50%) 50% / 16px 16px; }
+  .fallback { font-size:12px; color:#7c739e; padding:10px 0 2px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>VA-11 HALL-A 全息投影横幅配置中心</h1>
-  <div class="sub">GitHub 仓库：Baile2338/valhalla-banners ｜ 方案一配置表：<a href="./groups.txt" style="color:#7de2ff">groups.txt</a> ｜ 方案三规则：<a href="./scheme3_custom.txt" style="color:#7de2ff">scheme3_custom.txt</a></div>
-  <div class="card">
-    <div><span class="tag">槽位 01</span><strong>VA-11 CN Bar</strong>（绑定开房人：<code>白了戈白</code>）</div>
-    <div style="margin-top:8px;font-size:13px;color:#b8afd9;">直链地址：<code>https://baile2338.github.io/valhalla-banners/banners/slot_01.png</code></div>
-    <img src="./banners/slot_01.png" alt="VA-11 CN Bar Banner">
+  <h1>VA-11 HALL-A 瓦尔哈拉 × 独立调酒系统 云端素材托管中心</h1>
+  <div class="sub">
+    GitHub 仓库：<code>Baile2338/valhalla-banners</code> ｜ 
+    群组名单配置：<a href="./groups.txt" target="_blank">groups.txt</a> ｜ 
+    直链权限策略：<a href="./scheme3_custom.txt" target="_blank">scheme3_custom.txt</a>
   </div>
+
+  <div class="card">
+    <strong>五模块标准收图规格（编号 01 ～ 30，单边不超过 2048px，未传图自动保留游戏原版默认）</strong>
+    <table>
+      <thead>
+        <tr><th>模块</th><th>仓库路径</th><th>推荐像素规格</th><th>第四列开关代号</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. 一楼大厅全息横幅</td><td><code>banners/slot_01..30.png</code></td><td>2048 × 312（兼容 1536×234 / 1024×156）</td><td><code>banner</code></td></tr>
+        <tr><td>2. 走廊立体人物立牌</td><td><code>standees/char_01..30.png</code></td><td>1024 × 1024 或 900 × 1200（必须透明底）</td><td><code>char</code> / <code>standee</code></td></tr>
+        <tr><td>3. 走廊标志 / 艺术字牌</td><td><code>standees/logo_01..30.png</code></td><td>横版 1404 × 376；方形图标 1024 × 1024（必须透明底）</td><td><code>logo</code> / <code>standee</code></td></tr>
+        <tr><td>4. 外街巷口红灯箱招牌</td><td><code>alley_signs/slot_01..30.png</code></td><td>1024 × 320 或 512 × 160（16:5）</td><td><code>alley</code></td></tr>
+        <tr><td>5. 调酒客人酒单顶栏横幅</td><td><code>menu_banners/slot_01..30.png</code></td><td>996 × 174（高清 1992 × 348，兼容 1004×208）</td><td><code>menu</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>当前已登记群组槽位在线状态</h2>
+  <div id="slots-root"><div class="card">正在读取 <code>./groups.txt</code> ...</div></div>
 </div>
+
+<script>
+(async function() {
+  const root = document.getElementById('slots-root');
+  try {
+    const res = await fetch('./groups.txt?_=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const raw = await res.text();
+    const lines = raw.split(/\r?\n/);
+    const entries = [];
+    for (const rawLine of lines) {
+      const line = rawLine.replace(/^\uFEFF/, '').trim();
+      if (!line || line.startsWith('#')) continue;
+      const parts = line.split('|').map(s => s.trim());
+      if (parts.length < 3) continue;
+      const num = parseInt(parts[0], 10);
+      if (isNaN(num) || num < 1 || num > 30) continue;
+      const pad = String(num).padStart(2, '0');
+      const tags = (parts[3] ? parts[3].toLowerCase() : 'all');
+      entries.push({ pad, name: parts[1], users: parts[2], tags });
+    }
+    if (!entries.length) {
+      root.innerHTML = '<div class="card">当前 <code>groups.txt</code> 暂无已启用的群组行。</div>';
+      return;
+    }
+    const hasTag = (tags, tok) => !tags || tags === 'all' || tags === '*' || tags.includes(tok);
+    root.innerHTML = '';
+    for (const item of entries) {
+      const modules = [
+        { key: 'banner', label: '1. 一楼大厅全息大横幅', path: `banners/slot_${item.pad}.png`, on: hasTag(item.tags, 'banner'), wide: true },
+        { key: 'menu',   label: '5. 调酒客人菜单顶栏横幅', path: `menu_banners/slot_${item.pad}.png`, on: hasTag(item.tags, 'menu'), wide: true },
+        { key: 'char',   label: '2. 走廊右侧人物立牌', path: `standees/char_${item.pad}.png`, on: hasTag(item.tags, 'standee') || hasTag(item.tags, 'char'), wide: false },
+        { key: 'logo',   label: '3. 走廊左侧标志 / 艺术字', path: `standees/logo_${item.pad}.png`, on: hasTag(item.tags, 'standee') || hasTag(item.tags, 'logo'), wide: false },
+        { key: 'alley',  label: '4. 外街小巷红灯箱牌', path: `alley_signs/slot_${item.pad}.png`, on: hasTag(item.tags, 'alley'), wide: false }
+      ];
+      const card = document.createElement('div');
+      card.className = 'card';
+      const head = document.createElement('div');
+      const tagSpan = document.createElement('span');
+      tagSpan.className = 'tag';
+      tagSpan.textContent = '槽位 ' + item.pad;
+      const titleStrong = document.createElement('strong');
+      titleStrong.textContent = item.name + ' ';
+      const modSpan = document.createElement('span');
+      modSpan.className = 'tag tag-mod';
+      modSpan.textContent = '模块：' + item.tags;
+      head.append(tagSpan, titleStrong, modSpan);
+
+      const meta = document.createElement('div');
+      meta.style.cssText = 'margin-top:6px;font-size:13px;color:#b8afd9;';
+      meta.textContent = '绑定触发房主：' + item.users;
+
+      const grid = document.createElement('div');
+      grid.className = 'grid';
+      for (const m of modules) {
+        const box = document.createElement('div');
+        box.className = 'slot-box' + (m.wide ? ' wide' : '');
+        const st = document.createElement('div');
+        st.className = 'slot-title';
+        const sLeft = document.createElement('span');
+        sLeft.textContent = m.label;
+        const sRight = document.createElement('code');
+        sRight.textContent = m.path;
+        st.append(sLeft, sRight);
+        box.appendChild(st);
+
+        if (!m.on) {
+          const fb = document.createElement('div');
+          fb.className = 'fallback';
+          fb.textContent = '已在第四列关闭此模块（游戏内固定保留原版默认）';
+          box.appendChild(fb);
+        } else {
+          const img = document.createElement('img');
+          img.src = './' + m.path;
+          img.alt = m.label;
+          const fb = document.createElement('div');
+          fb.className = 'fallback';
+          fb.style.display = 'none';
+          fb.textContent = '暂未上传该图片（游戏内自动回退原版默认外观）';
+          img.onerror = () => { img.style.display = 'none'; fb.style.display = 'block'; };
+          box.append(img, fb);
+        }
+        grid.appendChild(box);
+      }
+      card.append(head, meta, grid);
+      root.appendChild(card);
+    }
+  } catch (err) {
+    root.innerHTML = '<div class="card">读取 <code>groups.txt</code> 失败：' + String(err) + '</div>';
+  }
+})();
+</script>
 </body>
 </html>
