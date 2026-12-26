@@ -67,7 +67,7 @@
         box.className = 'box' + (m.wide ? ' wide' : '');
         box.innerHTML = `<div class="bhead"><span>${m.title}</span><code>${m.path}</code></div>`;
         const img = document.createElement('img');
-        img.src = './' + m.path;
+        img.src = './' + m.path + '?v=' + Date.now();
         const emp = document.createElement('div');
         emp.className = 'empty';
         emp.style.display = 'none';
