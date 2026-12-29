@@ -11,7 +11,7 @@
 #   4. 调酒菜单顶栏   → menu_banners/slot_01.png （996×174 像素）
 # =====================================================================
 
-01 | VA-11 CN Bar | 白了戈白,MAMIYA BRONICA,Jax Абай
+01 | VA-11 CN Bar | 白了戈白,MAMIYA BRONICA,Jax Абай,Mista-魔法猫猫
 02 | Fairy Elixir | SonicDSS,Roro2338,MoxxRoxx,白了戈白
 03 | Kali's clubhouse | SonicDSS,白了戈白
 04 | 浅醉微光 | Rey Dirdge,白了戈白
